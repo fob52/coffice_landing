@@ -4,16 +4,17 @@
 <meta charset="UTF-8">
 <link rel="icon" type="image/png" href="favicon.png?v=2">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coffice – Best Cafés to Work From in NYC | Wi-Fi & Outlets Map</title>
-<meta name="description" content="Coffice is the community-powered map of the best cafés to work from. Find Wi-Fi passwords, outlets, and hidden gems near you.">
+<title>Coffice – Map. Sip. Work. | Work-Friendly Cafés</title>
+<meta name="description" content="Coffice is a free, community-powered map of work-friendly cafés. Check Wi-Fi, outlets, and noise before you go. 550+ cafés across 8 cities.">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Coffice – Best Cafés to Work From in NYC">
-<meta property="og:description" content="Community-powered map with Wi-Fi passwords, outlets & hidden gems.">
+<meta property="og:title" content="Coffice – Map. Sip. Work.">
+<meta property="og:description" content="Free, community-powered map of work-friendly cafés. 550+ cafés across 8 cities.">
 <meta property="og:image" content="https://cofficecafes.com/og-image.png">
 <meta property="og:url" content="https://cofficecafes.com">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cofficecafes.com/og-image.png">
 
 <!-- Canonical -->
 <link rel="canonical" href="https://cofficecafes.com/">
@@ -247,6 +248,15 @@
   }
 
   .btn-web:hover { opacity: 1; border-bottom-color: var(--cream); }
+
+  .hero-android {
+    font-size: 0.8rem;
+    color: var(--oat);
+    opacity: 0.7;
+    margin-top: 4px;
+  }
+
+  .nav-logo { display: inline-flex; text-decoration: none; }
 
   /* ── PHONE MOCKUPS ── */
   .phones-section {
@@ -601,8 +611,8 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Coffice",
-  "description": "Community-powered map of the best cafés to work from in NYC. Find Wi-Fi passwords, outlets, and hidden gems.",
-  "operatingSystem": "iOS",
+  "description": "Free, community-powered map of work-friendly cafés. Check Wi-Fi, outlets, and noise before you go. 550+ cafés across 8 cities.",
+  "operatingSystem": "iOS, Web",
   "applicationCategory": "TravelApplication",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "url": "https://cofficecafes.com"
@@ -613,14 +623,14 @@
  
 <!-- NAV -->
 <nav>
-  <div class="nav-logo"><img src="logo.png" alt="Coffice" style="height:32px;"></div>
+  <a class="nav-logo" href="/" aria-label="Coffice home"><img src="logo.png" alt="Coffice" style="height:32px;"></a>
   <a href="#download" class="nav-cta">Download Now</a>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
   <div class="hero-bg-circle"></div>
-  <h1 style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);">Find Work-Friendly Cafés in NYC — Wi-Fi Passwords, Outlets & Community Reviews</h1>
+  <h1 style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);">Find Work-Friendly Cafés — Wi-Fi, Outlets, and Community Reviews</h1>
   <p class="hero-eyebrow">Work From Anywhere</p>
 
   <div class="hero-logo-wrap" style="margin-bottom:8px;opacity:0;animation:fadeUp 0.7s ease forwards 0.2s">
@@ -636,7 +646,7 @@
     </div>
   </div>
 
-  <p class="hero-desc">The community-powered map of the best cafés and coworking spaces to work from. Find Wi-Fi passwords, outlets, and hidden gems — before you even walk in the door.</p>
+  <p class="hero-desc">The free, community-powered map of cafés and coworking spaces to work from. Check Wi-Fi, outlets, and noise before you walk in. Sign in to see members-only Wi-Fi passwords.</p>
 
   <div class="hero-ctas" id="download">
     <a href="https://apps.apple.com/us/app/cofficecafes/id6760617696" class="btn-appstore">
@@ -649,6 +659,7 @@
       </div>
     </a>
     <a href="https://app.cofficecafes.com/" class="btn-web">Or use the web app →</a>
+    <p class="hero-android">Android coming soon. The web app works in a mobile browser.</p>
   </div>
 </section>
 
@@ -656,13 +667,13 @@
 <section class="phones-section">
   <div class="phones-row">
     <div class="phone-card">
-     <img src="coffice-app-map-nyc-cafes.png" alt="Coffice map showing work-friendly cafés in NYC">  
+     <img src="coffice-app-map-nyc-nearby-cafes.png" alt="Coffice nearby list of work-friendly cafés">
   </div>
     <div class="phone-card">
-     <img src="coffice-app-map-nyc-nearby-cafes.png" alt="Coffice café detail page with Wi-Fi password, bathroom codes, and outlet info">
+     <img src="screen5.png" alt="Coffice favorites list of saved work cafés">
       </div>
     <div class="phone-card">
-    <img src="coffice-wifi-password-lookup.png.png" alt="Coffice neighborhood browse screen for Brooklyn cafés">  
+    <img src="screen4.png" alt="Coffice playlists and neighborhood browse screen">
     </div>
   </div>
 </section>
@@ -676,32 +687,32 @@
       <div class="feature-item">
         <span class="feature-emoji">🗺️</span>
         <h3 class="feature-title">Find your ideal workspace</h3>
-        <p class="feature-desc">See the best work-friendly spots around you instantly. Community-verified, always up to date.</p>
+        <p class="feature-desc">See work-friendly cafés around you on the map, then tap Search Nearby for a quick look at what’s close.</p>
       </div>
       <div class="feature-item">
         <span class="feature-emoji">📶</span>
-        <h3 class="feature-title">Wi-Fi & bathroom codes</h3>
-        <p class="feature-desc">Get the info that actually matters — passwords, outlet availability, and insider tips — before you walk in.</p>
+        <h3 class="feature-title">Know before you sit down</h3>
+        <p class="feature-desc">Check Wi-Fi, outlets, and noise from community ratings. Sign in to see members-only Wi-Fi passwords.</p>
       </div>
       <div class="feature-item">
         <span class="feature-emoji">❤️</span>
         <h3 class="feature-title">Save your go-to spots</h3>
-        <p class="feature-desc">Pin the places you love. Build your own list of favorite workspaces so your hidden gem is always one tap away.</p>
+        <p class="feature-desc">Keep favorite cafés one tap away, and use Want to work from for the places you still want to try.</p>
       </div>
       <div class="feature-item">
         <span class="feature-emoji">🔎</span>
-        <h3 class="feature-title">Browse by neighborhood</h3>
-        <p class="feature-desc">265 cafés across 23 neighborhoods in NYC and growing. Find your next office anywhere in the city.</p>
+        <h3 class="feature-title">Browse cities and neighborhoods</h3>
+        <p class="feature-desc">550+ cafés across 8 cities, including New York City, San Francisco, Paris, and Boston. In NYC, browse by neighborhood.</p>
       </div>
       <div class="feature-item">
-        <span class="feature-emoji">📍</span>
-        <h3 class="feature-title">Share hidden gems</h3>
-        <p class="feature-desc">Found a perfect spot? Pin it, drop the Wi-Fi password, and share it with the Coffice community.</p>
+        <span class="feature-emoji">🔗</span>
+        <h3 class="feature-title">Save from a link</h3>
+        <p class="feature-desc">Paste a TikTok, Reel, YouTube, or web link. Coffice finds the cafés so you can save them to Want to work from.</p>
       </div>
       <div class="feature-item">
         <span class="feature-emoji">✨</span>
-        <h3 class="feature-title">Always up to date</h3>
-        <p class="feature-desc">Built by the community, for the community. Spots get updated so you always know what to expect on arrival.</p>
+        <h3 class="feature-title">Feed, tips, and playlists</h3>
+        <p class="feature-desc">Follow community tips, photos, and reviews in the Feed. Browse playlists like Coffice’s Most Popular and Most Visited.</p>
       </div>
     </div>
   </div>
@@ -711,12 +722,12 @@
 <section class="stats-band">
   <div class="stats-inner">
     <div class="stat">
-      <span class="stat-num">265+</span>
+      <span class="stat-num">550+</span>
       <p class="stat-label">Cafés mapped</p>
     </div>
     <div class="stat">
-      <span class="stat-num">23</span>
-      <p class="stat-label">Neighborhoods</p>
+      <span class="stat-num">8</span>
+      <p class="stat-label">Cities</p>
     </div>
     <div class="stat">
       <span class="stat-num">100%</span>
@@ -741,7 +752,7 @@
   <div class="community-inner">
     <span class="quote-mark">"</span>
     <p class="community-quote">Your office is out there. Go find it.</p>
-    <p class="community-sub">Whether you're a student, a remote worker, or just someone who thinks better with a coffee in hand — Coffice helps you find your perfect spot.</p>
+    <p class="community-sub">Whether you're a student, a remote worker, or just someone who thinks better with a coffee in hand, Coffice helps you find your perfect spot.</p>
     <a href="https://apps.apple.com/us/app/cofficecafes/id6760617696" class="btn-appstore">
       <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
         <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
@@ -757,9 +768,9 @@
 <!-- FINAL CTA -->
 <section class="final-cta">
   <div class="final-cta-inner">
-    <p class="final-cta-label">Free on iOS</p>
+    <p class="final-cta-label">Free on iOS and the web</p>
     <h2 class="final-cta-title">Map. Sip. Work.</h2>
-    <p class="final-cta-sub">Start finding your perfect café today.</p>
+    <p class="final-cta-sub">Start finding your perfect café today. Android coming soon.</p>
     <div>
       <a href="https://apps.apple.com/us/app/cofficecafes/id6760617696" class="btn-appstore-dark">
         <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
@@ -771,6 +782,7 @@
         </div>
       </a>
     </div>
+    <p style="margin-top:18px;"><a href="https://app.cofficecafes.com/" class="btn-web" style="color:var(--espresso);border-bottom-color:rgba(59,26,8,0.4);">Or use the web app →</a></p>
   </div>
 </section>
 
@@ -781,6 +793,7 @@
     <a href="https://app.cofficecafes.com">Web App</a>
     <a href="mailto:hello@cofficecafes.com">hello@cofficecafes.com</a>
     <a href="https://www.notion.so/francescaobrien/CofficeCafes-Privacy-Policy-3248dcb25bf9803089cfc20f4a4e894e?source=copy_link">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
 </div>
 
 <div style="margin-bottom: 16px;">
@@ -791,9 +804,7 @@
   <p class="footer-copy">© 2026 Coffice. All rights reserved.</p>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
 <script>
-  const phones = document.querySelectorAll('.phone-card img');
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();

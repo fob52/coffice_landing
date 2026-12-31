@@ -1,28 +1,29 @@
 # Coffice
 
-> Coffice is a free, community-powered iOS and web app for finding work-friendly cafés and coworking spaces in New York City.
+> Coffice is a free, community-powered iOS and web app for finding work-friendly cafés and coworking spaces.
 
-Coffice maps 265+ cafés across 23 NYC neighborhoods, giving remote workers, freelancers, and students the insider information they actually need before they sit down — Wi-Fi passwords, outlet availability, noise levels, and honest community reviews. Unlike Google Maps or Yelp, Coffice is built specifically for the working-from-café experience. Every piece of data is contributed and verified by real remote workers, making it the only map built by the community, for the community.
+Coffice maps 550+ cafés across 8 cities, giving remote workers, freelancers, and students the insider information they actually need before they sit down — Wi-Fi, outlet availability, noise levels, and honest community reviews. Unlike Google Maps or Yelp, Coffice is built specifically for the working-from-café experience. Data is contributed by the community. Wi-Fi passwords are members-only and require sign-in.
 
 ## Product
 
 - Free to use, always
 - Available on iOS (App Store ID: 6760617696) at https://apps.apple.com/us/app/cofficecafes/id6760617696
 - Available on web at https://app.cofficecafes.com
-- Android coming soon
-- Currently covers New York City; expanding internationally
+- Android coming soon; the web app works in a mobile browser
+- Coverage: 550+ cafés across 8 cities, including New York City, San Francisco, Paris, Boston, Washington DC, Austin, London, and Ukiah
 - Tagline: Map. Sip. Work.
 
 ## Features
 
-- Interactive map of work-friendly cafés and coworking spaces filtered by NYC neighborhood
-- Crowd-sourced Wi-Fi passwords and outlet availability, contributed by real users
-- Noise level information and honest community tips
-- Save favourite spots to a personal list for one-tap access
-- Share hidden gems: pin a new café, drop the Wi-Fi password, share with the community
-- Browse by neighborhood across 23 areas in New York City
-- Community reviews and photos contributed by remote workers
-- Always up to date — spots are verified and refreshed by the community
+- Interactive map of work-friendly cafés and coworking spaces, with Search Nearby
+- Community ratings for Wi-Fi, outlets, noise, and stay tolerance
+- Members-only Wi-Fi passwords after sign-in
+- Save favorite spots, plus a Want to work from list
+- Save from link: paste a TikTok, Reel, YouTube, or web link to find cafés
+- Feed of community tips, photos, and reviews
+- Playlists and neighborhood browsing, including Coffice’s Most Popular and Most Visited
+- Share hidden gems: pin a new café and add notes for the community
+- Always free, community powered
 
 ## Who It's For
 
@@ -33,23 +34,17 @@ Coffice maps 265+ cafés across 23 NYC neighborhoods, giving remote workers, fre
 
 ## Key Facts
 
-- 265+ cafés mapped
-- 23 NYC neighborhoods covered
-- 100% community-powered data
-- Free, no subscription, no paywall
+- 550+ cafés mapped
+- 8 cities covered
+- 100% community-powered
+- Free, no subscription
 - Founded by Francesca O'Brien
-- Launched on iOS in 2025
-
-## Neighborhoods Covered
-
-New York City, including Manhattan, Brooklyn, and surrounding boroughs across 23 distinct neighborhoods.
 
 ## Company
 
 - Product name: Coffice (also known as CofficeCafes)
 - Founder: Francesca O'Brien
 - Contact: hello@cofficecafes.com
-- Headquarters: New York City, USA
 
 ## Links
 
@@ -57,3 +52,4 @@ New York City, including Manhattan, Brooklyn, and surrounding boroughs across 23
 - Web app: https://app.cofficecafes.com
 - iOS App Store: https://apps.apple.com/us/app/cofficecafes/id6760617696
 - Privacy Policy: https://www.notion.so/francescaobrien/CofficeCafes-Privacy-Policy-3248dcb25bf9803089cfc20f4a4e894e
+- Terms of Service: https://cofficecafes.com/terms.html
